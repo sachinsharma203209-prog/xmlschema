@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML Relationships - XML Validation Hub</title>
+    <meta name="description" content="Understand element hierarchy, tree structures, and data modeling in XML.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">XML Validator Pro</div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="xml-validation.html">Validation</a></li>
+                <li><a href="xml-schema.html">Schema</a></li>
+                <li><a href="xml-relationships.html">Relationships</a></li>
+                <li><a href="xml-tools.html">Tools</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>XML Relationships</h1>
+            <p>Explore the hierarchical structure and relationships within XML documents.</p>
+        </section>
+
+        <section>
+            <h2>Element Hierarchy and Tree Structures</h2>
+            <p>XML documents are structured as a tree of elements. This hierarchical structure is fundamental to how XML represents data. The document starts with a root element, and all other elements are nested within it, forming branches and leaves of the tree.</p>
+            <pre><code>
+&lt;bookstore&gt;
+  &lt;book category="cooking"&gt;
+    &lt;title lang="en"&gt;Everyday Italian&lt;/title&gt;
+    &lt;author&gt;Giada De Laurentiis&lt;/author&gt;
+    &lt;year&gt;2005&lt;/year&gt;
+    &lt;price&gt;30.00&lt;/price&gt;
+  &lt;/book&gt;
+  &lt;book category="children"&gt;
+    &lt;title lang="en"&gt;Harry Potter&lt;/title&gt;
+    &lt;author&gt;J K. Rowling&lt;/author&gt;
+    &lt;year&gt;2005&lt;/year&gt;
+    &lt;price&gt;29.99&lt;/price&gt;
+  &lt;/book&gt;
+&lt;/bookstore&gt;
+            </code></pre>
+            <p>In this example, `bookstore` is the root element. Each `book` element is a child of `bookstore`, and `title`, `author`, `year`, and `price` are children of `book`.</p>
+        </section>
+
+        <section>
+            <h2>Parent-Child Relationships</h2>
+            <p>Every element in an XML document, except the root, has exactly one parent. Elements that are directly contained within another element are considered its children. Elements at the same level, sharing the same parent, are called siblings.</p>
+            <p>Understanding these relationships is crucial for navigating and processing XML data using technologies like XPath and XSLT.</p>
+        </section>
+
+        <section>
+            <h2>Data Modeling Concepts</h2>
+            <p>XML is often used to model complex data structures. By defining elements and attributes, you can represent real-world entities and their relationships. For instance, you can model a customer with attributes like `id` and child elements like `name` and `address`.</p>
+        </section>
+
+        <section class="related-topics">
+            <h3>Related Concepts</h3>
+            <ul>
+                <li><a href="xml-schema.html">XML Schema</a></li>
+                <li><a href="xml-validation.html">XML Validation</a></li>
+                <li><a href="xml-tools.html">XML Tools</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+
+            <a href="tutorials.html">Tutorials</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
