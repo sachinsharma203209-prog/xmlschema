@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML Schema - XML Validation Hub</title>
+    <meta name="description" content="Learn about XML Schema (XSD), schema composition, and namespace management.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">XML Validator Pro</div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="xml-validation.html">Validation</a></li>
+                <li><a href="xml-schema.html">Schema</a></li>
+                <li><a href="xml-relationships.html">Relationships</a></li>
+                <li><a href="xml-tools.html">Tools</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>XML Schema (XSD)</h1>
+            <p>Define the structure, content, and semantics of your XML documents.</p>
+        </section>
+
+        <section>
+            <h2>XSD Schema Basics</h2>
+            <p>XML Schema Definition (XSD) is a World Wide Web Consortium (W3C) recommendation that specifies how to formally describe the elements in an Extensible Markup Language (XML) document. It is an XML-based alternative to Document Type Definitions (DTDs).</p>
+            <p>An XML schema defines the structure of an XML document, including the names of elements and attributes, their types, and the order and nesting of elements.</p>
+        </section>
+
+        <section>
+            <h2>Data Types</h2>
+            <p>XSD provides a rich set of built-in data types, such as string, integer, boolean, date, etc. You can also define your own custom data types.</p>
+            <pre><code>
+&lt;xs:element name="age" type="xs:integer"/&gt;
+&lt;xs:element name="isStudent" type="xs:boolean"/&gt;
+&lt;xs:element name="birthdate" type="xs:date"/&gt;
+            </code></pre>
+        </section>
+
+        <section>
+            <h2>Schema Composition and Relationships</h2>
+            <p>You can build complex schemas by combining multiple smaller schemas. The `include` and `import` elements allow you to reuse and extend existing schemas.</p>
+        </section>
+
+        <section>
+            <h2>Namespace Management</h2>
+            <p>XML namespaces are used to avoid naming conflicts between elements and attributes from different XML vocabularies. An XML schema can define a target namespace for the vocabulary it describes.</p>
+        </section>
+
+        <section class="related-topics">
+            <h3>Related Concepts</h3>
+            <ul>
+                <li><a href="xml-validation.html">XML Validation</a></li>
+                <li><a href="xml-relationships.html">XML Relationships</a></li>
+                <li><a href="xml-tools.html">XML Tools</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+
+            <a href="tutorials.html">Tutorials</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>

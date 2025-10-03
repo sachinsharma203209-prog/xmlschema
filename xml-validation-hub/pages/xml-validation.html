@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML Validation - XML Validation Hub</title>
+    <meta name="description" content="Learn about XML validation methods, tools, and common errors.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">XML Validator Pro</div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="xml-validation.html">Validation</a></li>
+                <li><a href="xml-schema.html">Schema</a></li>
+                <li><a href="xml-relationships.html">Relationships</a></li>
+                <li><a href="xml-tools.html">Tools</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>XML Validation</h1>
+            <p>Ensure your XML documents are well-formed and valid.</p>
+        </section>
+
+        <section>
+            <h2>Introduction to XML Validation</h2>
+            <p>XML validation is the process of checking a document written in XML to confirm that it is both well-formed and valid. A well-formed XML document conforms to the XML syntax rules. A valid XML document is well-formed and also conforms to the rules of a DTD or schema.</p>
+        </section>
+
+        <section>
+            <h2>Validation Methods</h2>
+            
+            <h3>DTD (Document Type Definition)</h3>
+            <p>DTD is the original validation mechanism for XML. It defines the legal building blocks of an XML document. A DTD can be declared inline in your XML document or as an external reference.</p>
+            <pre><code>
+&lt;!DOCTYPE note [
+  &lt;!ELEMENT note (to,from,heading,body)&gt;
+  &lt;!ELEMENT to      (#PCDATA)&gt;
+  &lt;!ELEMENT from    (#PCDATA)&gt;
+  &lt;!ELEMENT heading (#PCDATA)&gt;
+  &lt;!ELEMENT body    (#PCDATA)&gt;
+]&gt;
+            </code></pre>
+
+            <h3>XSD (XML Schema Definition)</h3>
+            <p>XSD is the successor of DTD. It is more powerful and flexible than DTD. XSD is written in XML and supports data types and namespaces.</p>
+            <pre><code>
+&lt;xs:element name="note">
+  &lt;xs:complexType&gt;
+    &lt;xs:sequence&gt;
+      &lt;xs:element name="to" type="xs:string"/&gt;
+      &lt;xs:element name="from" type="xs:string"/&gt;
+      &lt;xs:element name="heading" type="xs:string"/&gt;
+      &lt;xs:element name="body" type="xs:string"/&gt;
+    &lt;/xs:sequence&gt;
+  &lt;/xs:complexType&gt;
+&lt;/xs:element&gt;
+            </code></pre>
+
+            <h3>Schematron</h3>
+            <p>Schematron is a rule-based validation language for XML. It allows you to define complex rules that are not possible with DTD or XSD.</p>
+
+        </section>
+
+        <section>
+            <h2>Common Validation Errors</h2>
+            <p>Some common validation errors include missing or mismatched tags, incorrect attribute usage, and data type mismatches. You can use our <a href="xml-tools.html#xml-validator">XML Well-Formedness Validator</a> to quickly identify and fix these errors.</p>
+        </section>
+
+        <section class="related-topics">
+            <h3>Related Concepts</h3>
+            <ul>
+                <li><a href="xml-schema.html">XML Schema</a></li>
+                <li><a href="xml-tools.html">Validation Tools</a></li>
+
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+
+            <a href="tutorials.html">Tutorials</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>
